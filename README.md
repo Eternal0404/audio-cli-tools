@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Audio CLI Tools
 
 Audio CLI tools: convert, merge, and trim audio files easily from the terminal — simple, practical, and lightweight.
@@ -204,3 +205,7 @@ If you encounter any issues or have questions:
 Your Name - raiyanethar@gmail.com
 
 Project Link: [https://github.com/Eternal0404/audio-cli-tools](https://github.com/Eternal0404/audio-cli-tools)
+=======
+# audio-cli-tools
+"Audio CLI tools: convert, merge, and trim audio files easily from the terminal — simple, practical, and lightweight."
+>>>>>>> f05f2ac532f53cd65cc0edffd1b4de912fdf6e07
