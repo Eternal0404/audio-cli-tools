@@ -12,8 +12,8 @@ long_description = (this_directory / "README.md").read_text(encoding='utf-8')
 setup(
     name='audio-cli-tools',
     version='1.0.0',
-    author='Your Name',
-    author_email='your.email@example.com',
+    author='Eternal',
+    author_email='raiyanethar@gmail.com',
     description='Audio CLI tools: convert, merge, and trim audio files easily from the terminal',
     long_description=long_description,
     long_description_content_type='text/markdown',

@@ -43,9 +43,9 @@ class TestMerger(unittest.TestCase):
         
         mock_audio1 = MagicMock()
         mock_audio2 = MagicMock()
-        mock_combined = MagicMock()
-        mock_combined.__len__.return_value = 10000  # 10 seconds
-        mock_audio1.__add__ = MagicMock(return_value=mock_combined)
+        mock_audio1.__len__.return_value = 10000  # 10 seconds
+        # Mock in-place addition to return the same object
+        mock_audio1.__iadd__ = MagicMock(return_value=mock_audio1)
         
         mock_audio_segment.from_file.side_effect = [mock_audio1, mock_audio2]
         
@@ -55,7 +55,7 @@ class TestMerger(unittest.TestCase):
         # Verify
         self.assertEqual(result, output_path)
         self.assertEqual(mock_audio_segment.from_file.call_count, 2)
-        mock_combined.export.assert_called_once()
+        mock_audio1.export.assert_called_once()
     
     @patch('audio_cli.merger.AudioSegment')
     @patch('audio_cli.merger.validate_file_exists')

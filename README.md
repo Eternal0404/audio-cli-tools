@@ -195,12 +195,12 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## Support
 
 If you encounter any issues or have questions:
-- Open an issue on [GitHub Issues](https://github.com/YOUR_USERNAME/audio-cli-tools/issues)
+- Open an issue on [GitHub Issues](https://github.com/Eternal0404/audio-cli-tools/issues)
 - Check existing issues for solutions
 - Ensure FFmpeg is properly installed and accessible
 
 ## Author
 
-Your Name - your.email@example.com
+Your Name - raiyanethar@gmail.com
 
-Project Link: [https://github.com/YOUR_USERNAME/audio-cli-tools](https://github.com/YOUR_USERNAME/audio-cli-tools)
+Project Link: [https://github.com/Eternal0404/audio-cli-tools](https://github.com/Eternal0404/audio-cli-tools)
